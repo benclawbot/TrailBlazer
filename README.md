@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/trailblazer-banner.svg" alt="TrailBlazer" width="100%" />
+</p>
+
 # TrailBlazer
 
 TrailBlazer is a hiking trail finder and GPS tracking app focused on fast discovery, map-based exploration, and lightweight on-trail guidance.
